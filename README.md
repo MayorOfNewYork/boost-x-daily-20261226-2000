@@ -1,5 +1,9 @@
 # Boost X — 26 December 2026 entry
 
+[![make.fun · boost-x-daily-20261226-2000](https://make.fun/badge/boost-x-daily-20261226-2000.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261226-2000/MayorOfNewYork/boost-x-daily-20261226-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261226-2000/MayorOfNewYork/boost-x-daily-20261226-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+
 This repository is my entry for the make.fun Boost X edition dated
 26 December 2026 (`boost-x-daily-20261226-2000`). The edition window runs
 from 03:00 +07 on 27 December 2026 until 03:00 +07 on 28 December 2026.
